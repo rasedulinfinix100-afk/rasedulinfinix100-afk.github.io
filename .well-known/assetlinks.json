@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lotto.app",
+      "sha256_cert_fingerprints": [
+        "1D:45:72:7F:5E:4D:D3:1A:7F:F4:E6:EF:50:67:CC:ED:EC:79:08:82:EF:ED:84:D4:A9:A3:D8:83:F6:CE:31:02"
+      ]
+    }
+  }
+]
